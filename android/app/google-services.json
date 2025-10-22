@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33020169379",
+    "project_id": "bagh-chal-ec760",
+    "storage_bucket": "bagh-chal-ec760.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33020169379:android:9c339888eb35e0f4e84316",
+        "android_client_info": {
+          "package_name": "com.nepali.baghchal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuV5LsNPI9EmJfhfI1_VIoMF6xOkjb1u4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
